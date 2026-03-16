@@ -1,0 +1,9 @@
+{
+  "products": [
+    { "id": 1, "name": "Auriculares Sony WH-1000XM5", "price": 349.99, "originalPrice": 399.99, "category": "electronica", "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400", "rating": 4.8, "reviews": 2341, "stock": 15, "description": "Auriculares inalámbricos con cancelación de ruido líder en la industria.", "features": ["Cancelación de ruido activa", "30h batería", "Bluetooth 5.2"] },
+    { "id": 2, "name": "Zapatillas Nike Air Max 270", "price": 129.99, "originalPrice": 159.99, "category": "ropa", "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400", "rating": 4.5, "reviews": 891, "stock": 8, "description": "Las zapatillas más cómodas de Nike.", "features": ["Cámara Air Max", "Suela de goma"] },
+    { "id": 3, "name": "Libro: Clean Code", "price": 39.99, "originalPrice": 45.00, "category": "libros", "image": "https://images.unsplash.com/photo-1589998059171-988d887df646?w=400", "rating": 4.9, "reviews": 5432, "stock": 50, "description": "El libro esencial para todo desarrollador.", "features": ["464 páginas", "Robert C. Martin"] },
+    { "id": 4, "name": "Escritorio Gaming RGB", "price": 299.99, "originalPrice": 349.99, "category": "hogar", "image": "https://images.unsplash.com/photo-1593640495253-23196b27a87f?w=400", "rating": 4.6, "reviews": 432, "stock": 5, "description": "Escritorio con iluminación RGB.", "features": ["Iluminación RGB", "140x60cm"] }
+  ],
+  "orders": []
+}
